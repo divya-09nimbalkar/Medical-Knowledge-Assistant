@@ -140,7 +140,3 @@ Medical_Knowledge_Assistant/
 ##  Author
 
 **Divya** — AI/ML Developer | B.Tech Electronics & Telecom
-
-```
-
-```
