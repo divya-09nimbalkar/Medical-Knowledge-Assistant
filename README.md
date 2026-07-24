@@ -15,7 +15,7 @@
 ##  System Architecture
 
 
-```
+
 
 User Inquiry / Comma-Separated Symptoms Input
 │
