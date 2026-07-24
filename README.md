@@ -33,7 +33,7 @@ User Inquiry / Comma-Separated Symptoms Input
 ┌─────────────────────────────────────────────────────────────┐
 │            Gemini 2.5-Flash Knowledge Core Engine           │
 │  ┌──────────────────────────┐ ┌──────────────────────────┐  │
-│  │ Grounded Evidence Compiler│ │ JSON Mode Symptom Triage │  │
+│  │ Grounded Evidence Compiler│ │ JSON Mode Symptom Triage│  │
 │  └──────────────────────────┘ └──────────────────────────┘  │
 └────────────────────────┬────────────────────────────────────┘
 │
