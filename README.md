@@ -91,7 +91,7 @@ User Inquiry / Comma-Separated Symptoms Input
 
 ### 1. Build Local Target Project Workspace
 ```bash
-git clone [https://github.com/yourusername/Medical_Knowledge_Assistant.git](https://github.com/yourusername/Medical_Knowledge_Assistant.git)
+git clone [https://github.com/divya-09nimbalkar/Medical_Knowledge_Assistant.git](https://github.com/divya-09nimbalkar/Medical_Knowledge_Assistant.git)
 cd Medical_Knowledge_Assistant
 python -m venv venv
 source venv/bin/activate # Windows Terminal: .\venv\Scripts\activate
